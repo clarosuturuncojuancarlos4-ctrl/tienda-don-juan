@@ -1,0 +1,42 @@
+:root {
+    --primary-color: #198754;
+    --secondary-color: #212529;
+    --text-light: #ffffff;
+}
+
+/* Hero */
+.hero {
+    background: url("https://source.unsplash.com/1600x600/?food,restaurant") center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Botón flotante WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 100;
+    line-height: 60px;
+    text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    background-color: #25d366;
+}
+
+/* Ajustes */
+section h2 {
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
